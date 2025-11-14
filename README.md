@@ -1,4 +1,6 @@
-## Hi there 👋
+<p align="center">
+  <img src="https://api.boot.dev/v1/users/public/019c9819-fb7e-462e-9a6d-c343a62e50e3/thumbnail" >
+</p>
 
 <!--
 **Skorgum/Skorgum** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
